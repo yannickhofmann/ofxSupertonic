@@ -1,0 +1,42 @@
+# Operating systems
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.xcuserdata/
+*.xcworkspace/
+*.xcodeproj/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Temporary files
+*~
+*.swp
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# openFrameworks build output
+**/obj/
+**/bin/*
+!**/bin/data/
+!**/bin/data/**
+
+# Downloaded models and generated audio
+**/bin/data/models/
+**/bin/data/*.wav
+
+# Installer-generated libraries
+/libs/
